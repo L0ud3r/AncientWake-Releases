@@ -1428,5 +1428,11 @@
       "sha256": "7c8127007131559a3daa04aa3a3e8d1477975fe449f59917c5c75d86fa1f904f",
       "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.13.2103/7c8127007131559a3daa04aa3a3e8d1477975fe449f59917c5c75d86fa1f904f"
     }
-  ]
+  ],
+  "launcher": {
+    "version": "1.1.0",
+    "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/launcher-v1.1.0/AncientWake-Setup-1.1.0.exe",
+    "sha256": "a3307d624f342420c7a470d34653a4990103372d318d33492975593806cfcd84",
+    "size": 3104878
+  }
 }
