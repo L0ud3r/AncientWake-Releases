@@ -1280,9 +1280,9 @@
     }
   ],
   "launcher": {
-    "version": "1.2.0",
-    "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/launcher-v1.2.0/AncientWake-Setup-1.2.0.exe",
-    "sha256": "9e23466c3df3b237b8ce20a8971cca991b5a77915ff15864db123627b4fa9af2",
-    "size": 3106339
+    "version": "1.3.0",
+    "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/launcher-v1.3.0/AncientWake-Setup-1.3.0.exe",
+    "sha256": "cd7ed84c1f0bc574bb083afb1369f5a7221b93851353a77b4d934482553578b6",
+    "size": 3090136
   }
 }
