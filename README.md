@@ -4,7 +4,7 @@ A first-person zombie survival game, currently in private playtest.
 
 ## Install
 
-1. Download the installer: **[AncientWake-Setup-1.2.0.exe](https://github.com/L0ud3r/AncientWake-Releases/releases/download/launcher-v1.2.0/AncientWake-Setup-1.2.0.exe)**
+1. Download the installer: **[AncientWake-Setup-1.3.0.exe](https://github.com/L0ud3r/AncientWake-Releases/releases/download/launcher-v1.3.0/AncientWake-Setup-1.3.0.exe)**
 2. Run it. Windows may show "Windows protected your PC" because the installer is not signed yet: choose **More info**, then **Run anyway**.
 3. If a component is missing (the .NET 10 Desktop Runtime), the installer asks before installing it and then carries on by itself.
 4. In the launcher, create your account (player name and password) and press **Instalar**.
