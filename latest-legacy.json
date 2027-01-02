@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "release",
-  "version": "2026.12.30.1831-legacy",
-  "publishedUtc": "2026-12-30T18:33:28Z",
+  "version": "2027.01.02.0250-legacy",
+  "publishedUtc": "2027-01-02T02:51:16Z",
   "executable": "AncientWake.exe",
-  "buildIdentitySha256": "ed62ec4b0a7f44a6bc275b90ac30ad72be6fc5a4c5b4605cb5a2a6601368f651",
+  "buildIdentitySha256": "7493c3408b8ce05f3a21bad53d573034dcaf33d321dae0cbf3828b55d528791c",
   "files": [
     {
       "path": "AncientWake_Data/app.info",
@@ -15,20 +15,20 @@
     {
       "path": "AncientWake_Data/boot.config",
       "size": 156,
-      "sha256": "24303a6ccb310736ddf91e4323867e08165800af7421dc91dfc3f2fd1090df5f",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/24303a6ccb310736ddf91e4323867e08165800af7421dc91dfc3f2fd1090df5f"
+      "sha256": "81e91380a20c97701c07d31572eee5c9d744c31956c60f0d42efc3dcd51f917e",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/81e91380a20c97701c07d31572eee5c9d744c31956c60f0d42efc3dcd51f917e"
     },
     {
       "path": "AncientWake_Data/globalgamemanagers",
-      "size": 235844,
-      "sha256": "5fc99ac9d334df662887b3146d256aed9c9c33d321dbe8aef06d9d6a2256fe65",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/5fc99ac9d334df662887b3146d256aed9c9c33d321dbe8aef06d9d6a2256fe65"
+      "size": 237252,
+      "sha256": "6ffba4e87ddfdaf249ef15c949681a7024f3cbb4ef97e83beb1ee03f65db6234",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/6ffba4e87ddfdaf249ef15c949681a7024f3cbb4ef97e83beb1ee03f65db6234"
     },
     {
       "path": "AncientWake_Data/globalgamemanagers.assets",
-      "size": 1205096,
-      "sha256": "c8933a440d5ef4d653d01315fd2705ae134f4c561ec042d4fbb539543767197a",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/c8933a440d5ef4d653d01315fd2705ae134f4c561ec042d4fbb539543767197a"
+      "size": 1205352,
+      "sha256": "8f8c80b40274eeaade6b8976915858b89d2dab07601b0c413713ccd700d6af90",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/8f8c80b40274eeaade6b8976915858b89d2dab07601b0c413713ccd700d6af90"
     },
     {
       "path": "AncientWake_Data/globalgamemanagers.assets.resS",
@@ -39,8 +39,8 @@
     {
       "path": "AncientWake_Data/level0",
       "size": 925688,
-      "sha256": "5d56a9a68177fc25afe7739d3ff7188d33731eb950ce1843922b5d5172dbbe74",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/5d56a9a68177fc25afe7739d3ff7188d33731eb950ce1843922b5d5172dbbe74"
+      "sha256": "2d6af0741bebea9dfd8176d5dba1189bd2f36a19b20764b3a5fb893a67004678",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/2d6af0741bebea9dfd8176d5dba1189bd2f36a19b20764b3a5fb893a67004678"
     },
     {
       "path": "AncientWake_Data/level0.resS",
@@ -51,8 +51,8 @@
     {
       "path": "AncientWake_Data/level1",
       "size": 5571868,
-      "sha256": "e320b3390ea71c21bbc61d127af68a9d277e6d09e0f169ef2e6f4098a112af2b",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/e320b3390ea71c21bbc61d127af68a9d277e6d09e0f169ef2e6f4098a112af2b"
+      "sha256": "a59ba11b00d42300119e83f280bab745c57d66cfdd09a3663b05da5bd8106149",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/a59ba11b00d42300119e83f280bab745c57d66cfdd09a3663b05da5bd8106149"
     },
     {
       "path": "AncientWake_Data/level1.resS",
@@ -63,8 +63,8 @@
     {
       "path": "AncientWake_Data/level2",
       "size": 404544,
-      "sha256": "979bc2f00c3d232ceeab54f871c2b4c149b241173dfd76accc360ab5605a6c2d",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/979bc2f00c3d232ceeab54f871c2b4c149b241173dfd76accc360ab5605a6c2d"
+      "sha256": "30117edc472126b68f94a7e0623cac207f1e35e811bc188b9ea92eca69698c3a",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/30117edc472126b68f94a7e0623cac207f1e35e811bc188b9ea92eca69698c3a"
     },
     {
       "path": "AncientWake_Data/level2.resS",
@@ -74,15 +74,15 @@
     },
     {
       "path": "AncientWake_Data/Managed/AncientWake.Runtime.dll",
-      "size": 1846272,
-      "sha256": "e8ba4fe4800d44e49bf9f39745a8f86edce7fc81d7f8b815cefc805400075b8c",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/e8ba4fe4800d44e49bf9f39745a8f86edce7fc81d7f8b815cefc805400075b8c"
+      "size": 1927680,
+      "sha256": "6f6051ced8de365097870a0cb24cbac57714000be66502308cdb09d4d3cb4e60",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/6f6051ced8de365097870a0cb24cbac57714000be66502308cdb09d4d3cb4e60"
     },
     {
       "path": "AncientWake_Data/Managed/Assembly-CSharp.dll",
       "size": 3584,
-      "sha256": "994c082b050c88dd890b4afe4e96df1774c1b4db3089b8acb93aa74c598ae8fa",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/994c082b050c88dd890b4afe4e96df1774c1b4db3089b8acb93aa74c598ae8fa"
+      "sha256": "6d86dabeb94fb57d59668eec3e2710bee2ce08bd226e4041fbf7eb47d6af5418",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/6d86dabeb94fb57d59668eec3e2710bee2ce08bd226e4041fbf7eb47d6af5418"
     },
     {
       "path": "AncientWake_Data/Managed/Mono.Security.dll",
@@ -1004,15 +1004,21 @@
     },
     {
       "path": "AncientWake_Data/resources.assets",
-      "size": 14792400,
-      "sha256": "3234d658b980dd13e5ed80c0a05f845fb5fdba1a87473459a25b1019633eb6c5",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/3234d658b980dd13e5ed80c0a05f845fb5fdba1a87473459a25b1019633eb6c5"
+      "size": 15405936,
+      "sha256": "e7a0f245443ea50bdcd175abd1f253a28475ab720d71dc061764d8be68eb2146",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/e7a0f245443ea50bdcd175abd1f253a28475ab720d71dc061764d8be68eb2146"
     },
     {
       "path": "AncientWake_Data/resources.assets.resS",
-      "size": 41966384,
-      "sha256": "ebfb28e76b4ebd6d046e95df740f3cf34b597aa393913e36050f1057a9c87cb0",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.29.1319-legacy/ebfb28e76b4ebd6d046e95df740f3cf34b597aa393913e36050f1057a9c87cb0"
+      "size": 47559136,
+      "sha256": "aa1223907ee30ee0060cecc493e6bef6e747128997084918f16ef623460fc8b8",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/aa1223907ee30ee0060cecc493e6bef6e747128997084918f16ef623460fc8b8"
+    },
+    {
+      "path": "AncientWake_Data/resources.resource",
+      "size": 2924256,
+      "sha256": "2ffdfe7a0ed4c03403dd60cbd504f1935a7d4ed8369f6f26d3f69e1100513394",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/2ffdfe7a0ed4c03403dd60cbd504f1935a7d4ed8369f6f26d3f69e1100513394"
     },
     {
       "path": "AncientWake_Data/Resources/unity default resources",
@@ -1041,8 +1047,8 @@
     {
       "path": "AncientWake_Data/sharedassets0.assets",
       "size": 10189336,
-      "sha256": "9d898ff9cadbc9ce865f02784be1bf46912d9899aae09f5d2f7a79e38605f315",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/9d898ff9cadbc9ce865f02784be1bf46912d9899aae09f5d2f7a79e38605f315"
+      "sha256": "a97234a12ee3fc36a5861754c5480ce2b683a6424f5e5596fbe44d8c19695893",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/a97234a12ee3fc36a5861754c5480ce2b683a6424f5e5596fbe44d8c19695893"
     },
     {
       "path": "AncientWake_Data/sharedassets0.assets.resS",
@@ -1059,8 +1065,8 @@
     {
       "path": "AncientWake_Data/sharedassets1.assets",
       "size": 13377596,
-      "sha256": "34c61314f4d208c87dfc1225c4f6263b4fcd2d792b112f06baf2b11d32d42969",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/34c61314f4d208c87dfc1225c4f6263b4fcd2d792b112f06baf2b11d32d42969"
+      "sha256": "81f1eff4dad7e01c5f5b331b256fb5bd1df7b59541606cc6eb9350210a753199",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/81f1eff4dad7e01c5f5b331b256fb5bd1df7b59541606cc6eb9350210a753199"
     },
     {
       "path": "AncientWake_Data/sharedassets1.assets.resS",
@@ -1077,8 +1083,8 @@
     {
       "path": "AncientWake_Data/sharedassets2.assets",
       "size": 31660,
-      "sha256": "02b9046046b19c90f86a23f1ab8df4060ac2bafa8d6652e5647b255c90aa69f7",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/02b9046046b19c90f86a23f1ab8df4060ac2bafa8d6652e5647b255c90aa69f7"
+      "sha256": "2527d082f1d57ccf45849bf33a88f24dbf067237665b2f938e0ff28acfcc1985",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/2527d082f1d57ccf45849bf33a88f24dbf067237665b2f938e0ff28acfcc1985"
     },
     {
       "path": "AncientWake_Data/sharedassets2.assets.resS",
@@ -1113,8 +1119,8 @@
     {
       "path": "LEIA-ME.txt",
       "size": 2310,
-      "sha256": "28e58db8747709ee65d3a00be53501fcc44523fc800a904ede403e31242be54b",
-      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2026.12.30.1831-legacy/28e58db8747709ee65d3a00be53501fcc44523fc800a904ede403e31242be54b"
+      "sha256": "4e0b019c4c312eab62bb0681ea0e11111aee0ac88dea3497c80fab76ed3ae760",
+      "url": "https://github.com/L0ud3r/AncientWake-Releases/releases/download/v2027.01.02.0250-legacy/4e0b019c4c312eab62bb0681ea0e11111aee0ac88dea3497c80fab76ed3ae760"
     },
     {
       "path": "Licenses/FPSHands-CC-BY-3.0.txt",
